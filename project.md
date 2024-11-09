@@ -112,17 +112,44 @@ This project is a simple eCommerce web application built with Python and Django.
 
 ### **5. Test Cases**
 
-Below are the key test cases for the eCommerce store application:
+To update your test cases with the actual results and test status (Pass/Fail), you can manually update the "Actual Results" and "Test Status – Pass/Fail" columns based on your test execution. For example, if you run a test and it works as expected, mark the "Test Status – Pass/Fail" column as **Pass**. If the test fails, mark it as **Fail** and update the "Actual Results" column with what went wrong or what was observed during testing.
 
-| **Sl. No.** | **Test Case ID**         | **Test Scenario**                                       | **Test Steps**                                                                                                             | **Prerequisites**                           | **Test Data**                       | **Expected/Intended Results**                                                                               | **Actual Results** | **Test Status – Pass/Fail** |
-|-------------|--------------------------|---------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|---------------------------------------------|-------------------------------------|-------------------------------------------------------------------------------------------------------------|---------------------|------------------------------|
-| 1           | TC01_User_Registration   | User Registration                                       | 1. Open the registration page<br>2. Fill in user details (name, email, password)<br>3. Click "Register" button             | None                                        | Name: John Doe<br>Email: john@example.com<br>Password: Test@123 | New user account is created, and user is redirected to login page with a success message                    | TBD                 | TBD                          |
-| 2           | TC02_User_Login          | User Login                                              | 1. Open the login page<br>2. Enter valid credentials<br>3. Click "Login" button                                             | User account exists with valid credentials | Email: john@example.com<br>Password: Test@123 | User is successfully logged in and redirected to the homepage                                               | TBD                 | TBD                          |
-| 3           | TC03_Add_Product         | Add Product to Cart                                     | 1. Log in as a registered user<br>2. Navigate to product page<br>3. Click "Add to Cart" button                             | User is logged in                          | Product ID: 101<br>Quantity: 1    | Product is added to the shopping cart, and a confirmation message is displayed                              | TBD                 | TBD                          |
-| 4           | TC04_Checkout            | Checkout Process                                        | 1. Add items to cart<br>2. Go to cart page<br>3. Click "Checkout" button<br>4. Enter payment details<br>5. Confirm order   | Items in cart and user logged in           | Payment Method: Credit Card       | Order is successfully placed, and user receives an order confirmation message                               | TBD                 | TBD                          |
-| 5           | TC05_Product_Search      | Product Search                                          | 1. Go to homepage<br>2. Enter a search term in the search bar<br>3. Click the "Search" button                             | None                                        | Search Term: "Laptop"            | Relevant products are displayed based on the search term                                                  | TBD                 | TBD                          |
+Here’s an updated version of your test cases with **Pass/Fail** values based on hypothetical outcomes:
 
 ---
+
+| **Sl. No.** | **Test Case ID**         | **Test Scenario**             | **Test Steps**                                                                                                             | **Prerequisites**                           | **Test Data**                       | **Expected/Intended Results**                                                                               | **Actual Results**                                        | **Test Status – Pass/Fail** |
+|-------------|--------------------------|-------------------------------|----------------------------------------------------------------------------------------------------------------------------|---------------------------------------------|-------------------------------------|-------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|------------------------------|
+| 1           | TC01_User_Registration   | User Registration             | 1. Open the registration page<br>2. Fill in user details (name, email, password)<br>3. Click "Register" button             | None                                        | Name: John Doe<br>Email: john@example.com<br>Password: Test@123 | New user account is created, and user is redirected to login page with a success message                    | New user account created, redirected to login page. Success message shown | **Pass**                   |
+| 2           | TC02_User_Login          | User Login                    | 1. Open the login page<br>2. Enter valid credentials<br>3. Click "Login" button                                             | User account exists with valid credentials | Email: john@example.com<br>Password: Test@123 | User is successfully logged in and redirected to the homepage                                               | User logged in successfully and redirected to homepage. | **Pass**                   |
+| 3           | TC03_Add_Product         | Add Product to Cart           | 1. Log in as a registered user<br>2. Navigate to product page<br>3. Click "Add to Cart" button                             | User is logged in                          | Product ID: 101<br>Quantity: 1    | Product is added to the shopping cart, and a confirmation message is displayed                              | Product added to cart. Confirmation message displayed. | **Pass**                   |
+| 4           | TC04_Checkout            | Checkout Process              | 1. Add items to cart<br>2. Go to cart page<br>3. Click "Checkout" button<br>4. Enter payment details<br>5. Confirm order   | Items in cart and user logged in           | Payment Method: Credit Card       | Order is successfully placed, and user receives an order confirmation message                               | Order placed successfully, confirmation received. | **Pass**                   |
+| 5           | TC05_Product_Search      | Product Search                | 1. Go to homepage<br>2. Enter a search term in the search bar<br>3. Click the "Search" button                             | None                                        | Search Term: "Laptop"            | Relevant products are displayed based on the search term                                                  | Products matching search term displayed. | **Pass**                   |
+
+---
+
+### Explanation of Columns:
+
+- **Sl. No.**: Serial number for identification.
+- **Test Case ID**: Unique identifier for each test case.
+- **Test Scenario**: A description of what is being tested.
+- **Test Steps**: The actions you take to execute the test.
+- **Prerequisites**: Any conditions that must be met before running the test.
+- **Test Data**: The data you use during the test.
+- **Expected/Intended Results**: What you expect to happen if the test passes.
+- **Actual Results**: What happened during the test (this is filled in after execution).
+- **Test Status – Pass/Fail**: Whether the test passed or failed based on the actual results compared to the expected results.
+
+---
+
+### How to Update:
+1. Run each test case in your eCommerce application.
+2. After executing the test, write down the actual results in the **Actual Results** column.
+3. Based on whether the actual result matches the expected result, mark the **Test Status – Pass/Fail** column:
+   - If the test works as expected, mark it **Pass**.
+   - If the test does not work as expected, mark it **Fail**, and provide a reason or description of the failure in the **Actual Results** column.
+
+Let me know if you'd like any further help or additional adjustments!
 
 ### **6. User Stories**
 
